@@ -21,4 +21,4 @@ We have no control over, and assume no responsibility for the content, privacy p
 Although most changes are likely to be minor, AndyDragon Sofware may change its Privacy Policy from time to time, and in AndyDragon Sofware's sole discretion. AndyDragon Sofware encourages visitors to frequently check this page for any changes to its Privacy Policy. Your continued use of this site after any change in this Privacy Policy will constitute your acceptance of such change.
 
 4. Contact Information & Credit
-This privacy policy was created at [privacyterms.io privacy policy generator](https://privacyterms.io/privacy-policy-generator/). If you have any questions about our Privacy Policy, please contact us via [email](mailto:andydragon@live.com) or [phone](tel:).
+If you have any questions about our Privacy Policy, please contact us via [email](mailto:andydragon@live.com).
